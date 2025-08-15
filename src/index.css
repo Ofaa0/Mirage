@@ -1,0 +1,45 @@
+@import url("https://fonts.googleapis.com/css2?family=Bungee+Inline&family=Cinzel+Decorative:wght@400;700;900&family=Marcellus+SC&family=Pirata+One&display=swap");
+
+@import "tailwindcss";
+@plugin "daisyui";
+@tailwind utilities;
+
+@layer utilities {
+  .center-center {
+    @apply flex items-center justify-center;
+  }
+}
+
+.font-Marcellus {
+  font-family: "Marcellus SC", serif;
+}
+.font-Decorative {
+  font-family: "Cinzel Decorative", serif;
+}
+.font-Bungee {
+  font-family: "Bungee Inline", sans-serif;
+}
+.font-Pirata {
+  font-family: "Pirata One", system-ui;
+}
+
+.clip-path-shape {
+  clip-path: polygon(
+    20% 0%,
+    80% 0%,
+    100% 20%,
+    100% 80%,
+    80% 100%,
+    20% 100%,
+    0% 80%,
+    0% 20%
+  );
+}
+body {
+  overflow-x: hidden;
+  background-color: #dbeafe;
+}
+
+.our-btn:hover .our-icon{
+transform: rotate(30deg);
+}
